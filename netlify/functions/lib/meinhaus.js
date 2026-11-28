@@ -55,8 +55,9 @@ const SITES = {
   'cambridgeeavestrough.ca':            { enabled: true,  trade: 'Eavestrough',                                          label: 'Cambridge Eavestrough', domain: 'cambridgeeavestrough.ca' },
   'Cambridge Eavestrough':              { enabled: true,  trade: 'Eavestrough',                                          label: 'Cambridge Eavestrough', domain: 'cambridgeeavestrough.ca' },
   // ---- PAID: $500 + HST / month, exclusive, since Sep 2026 ----
-  'guelpheavestrough.com':        { enabled: true,  trade: 'Eavestrough',            label: 'Guelph Eavestrough', domain: 'guelpheavestrough.com' },
-  'Guelph Eavestrough':           { enabled: true,  trade: 'Eavestrough',            label: 'Guelph Eavestrough', domain: 'guelpheavestrough.com' },
+  // 2026-11-28 (Mark): Guelph Eavestrough off Meinhaus for good, all leads to Patrick (RoofGutters)
+  'guelpheavestrough.com':        { enabled: false, trade: 'Eavestrough',            label: 'Guelph Eavestrough', domain: 'guelpheavestrough.com' },
+  'Guelph Eavestrough':           { enabled: false, trade: 'Eavestrough',            label: 'Guelph Eavestrough', domain: 'guelpheavestrough.com' },
 
   // ---- FREE TEST → $750/mo offer sent Sep 2026. ON since 2026-09-20 (Mark) ----
   'guelphdrywalling.com':         { enabled: true,  trade: 'Drywalling',             label: 'Guelph Drywalling', domain: 'guelphdrywalling.com' },

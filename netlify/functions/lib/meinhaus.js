@@ -69,8 +69,8 @@ const SITES = {
 
   // ---- ON since 2026-09-22 (Mark): Guelph Basement Waterproofing ----
   // ---- NOT YET SOLD — mapped so enabling is a one-word change ----
-  'guelphbasementwaterproofing.com': { enabled: true , trade: 'Basement Waterproofing', label: 'Guelph Basement Waterproofing', domain: 'guelphbasementwaterproofing.com' },
-  'Guelph Basement Waterproofing':   { enabled: true , trade: 'Basement Waterproofing', label: 'Guelph Basement Waterproofing', domain: 'guelphbasementwaterproofing.com' },
+  'guelphbasementwaterproofing.com': { enabled: false, trade: 'Basement Waterproofing', label: 'Guelph Basement Waterproofing', domain: 'guelphbasementwaterproofing.com' },
+  'Guelph Basement Waterproofing':   { enabled: false, trade: 'Basement Waterproofing', label: 'Guelph Basement Waterproofing', domain: 'guelphbasementwaterproofing.com' },
   // ---- ON since 2026-09-30 (Mark): Guelph Electrical — Brad/Electrical Measures withdrew, site handed to Meinhaus ----
   'guelphelectrical.com':         { enabled: false, trade: 'Electrical',             label: 'Guelph Electrical', domain: 'guelphelectrical.com' },
   'Guelph Electrical':            { enabled: false, trade: 'Electrical',             label: 'Guelph Electrical', domain: 'guelphelectrical.com' },
@@ -176,10 +176,10 @@ const SITES = {
   'Guelph Basement Renovation':        { enabled: false, trade: 'Basement Renovation',       label: 'Guelph Basement Renovation', domain: 'guelphbasementrenovation.com' },
   'guelphhousecleaning.com':           { enabled: false, trade: 'House Cleaning',            label: 'Guelph House Cleaning', domain: 'guelphhousecleaning.com' },
   'Guelph House Cleaning':             { enabled: false, trade: 'House Cleaning',            label: 'Guelph House Cleaning', domain: 'guelphhousecleaning.com' },
-  'guelphfoundationrepair.com':      { enabled: true , trade: 'Foundation Repair',      label: 'Guelph Foundation Repair', domain: 'guelphfoundationrepair.com' },
-  'Guelph Foundation Repair':        { enabled: true , trade: 'Foundation Repair',      label: 'Guelph Foundation Repair', domain: 'guelphfoundationrepair.com' },
-  'guelphplumbers.ca':               { enabled: true , trade: 'Plumbing',               label: 'Guelph Plumbers', domain: 'guelphplumbers.ca' },
-  'Guelph Plumbers':                 { enabled: true , trade: 'Plumbing',               label: 'Guelph Plumbers', domain: 'guelphplumbers.ca' },
+  'guelphfoundationrepair.com':      { enabled: false, trade: 'Foundation Repair',      label: 'Guelph Foundation Repair', domain: 'guelphfoundationrepair.com' },
+  'Guelph Foundation Repair':        { enabled: false, trade: 'Foundation Repair',      label: 'Guelph Foundation Repair', domain: 'guelphfoundationrepair.com' },
+  'guelphplumbers.ca':               { enabled: false, trade: 'Plumbing',               label: 'Guelph Plumbers', domain: 'guelphplumbers.ca' },
+  'Guelph Plumbers':                 { enabled: false, trade: 'Plumbing',               label: 'Guelph Plumbers', domain: 'guelphplumbers.ca' },
 
   // ---- 2026-10-28: unwired live sites moved to Meinhaus at $30/lead (Mark) ----
   'guelphwindows.ca':                  { enabled: false, trade: 'Windows',                   label: 'Guelph Windows', domain: 'guelphwindows.ca' },

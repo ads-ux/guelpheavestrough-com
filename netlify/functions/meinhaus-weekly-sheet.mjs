@@ -23,4 +23,5 @@ export default async () => {
 };
 
 // Mondays 12:47 UTC (8:47 am Toronto in summer time, 7:47 am in winter)
-export const config = { schedule: '47 12 * * 1' };
+// 2026-12-14 (Mark): RETIRED, no longer working with Meinhaus. Schedule removed so it never fires.
+// export const config = { schedule: '47 12 * * 1' };

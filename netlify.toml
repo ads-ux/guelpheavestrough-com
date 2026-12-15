@@ -1,10 +1,6 @@
 [build]
 publish = "."
 
-[functions]
-directory = "netlify/functions"
-node_bundler = "esbuild"
-
 [[redirects]]
 from = "/services.html"
 to = "/#services"

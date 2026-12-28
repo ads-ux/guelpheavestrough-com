@@ -45,7 +45,8 @@ nav { display: flex; align-items: center; justify-content: space-between; paddin
 /* Hero */
 .hero { background: linear-gradient(rgba(26,82,118,0.72), rgba(21,67,96,0.82)), url(../images/hero-bg.webp) center/cover no-repeat; color: white; padding: 80px 20px; text-align: center; }
 .hero h1 { font-size: clamp(1.8rem, 4vw, 3rem); font-weight: 800; margin-bottom: 16px; line-height: 1.2; }
-.hero-sub { font-size: 1.2rem; opacity: 0.9; max-width: 600px; margin: 0 auto 32px; }
+.hero-sub { font-size: 1.2rem; opacity: 0.9; max-width: 600px; margin: 0 auto 16px; }
+.hero-lead { font-size: 1.05rem; opacity: 0.92; max-width: 760px; margin: 0 auto 32px; line-height: 1.55; }
 .hero-cta { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
 
 /* Page hero */
@@ -124,6 +125,7 @@ nav { display: flex; align-items: center; justify-content: space-between; paddin
 .section-cta { padding: 72px 20px; background: var(--primary); color: white; text-align: center; }
 .section-cta h2 { font-size: 2rem; margin-bottom: 12px; }
 .section-cta p { font-size: 1.1rem; opacity: 0.9; margin-bottom: 28px; }
+.section-cta p a { color: #fff; text-decoration: underline; }
 
 /* Legal */
 .section-legal { padding: 72px 20px; }
